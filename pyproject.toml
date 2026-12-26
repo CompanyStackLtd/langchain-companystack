@@ -4,14 +4,14 @@ build-backend = "hatchling.build"
 
 [project]
 name = "langchain-companystack"
-version = "0.1.0"
-description = "LangChain tools for the CompanyStack API: search UK companies and read company profiles, officers and persons with significant control from the Companies House register."
+version = "0.1.1"
+description = "Companies House data for LangChain agents: tools to search UK companies and read company profiles, officers and persons with significant control through the CompanyStack API (CoIntel™)."
 readme = "README.md"
 requires-python = ">=3.10"
 license = "MIT"
 license-files = ["LICENSE"]
 authors = [{ name = "CompanyStack Limited", email = "support@companystack.co.uk" }]
-keywords = ["langchain", "companystack", "companies-house", "uk", "company-data", "tools"]
+keywords = ["langchain", "langchain-tools", "companies-house", "companies-house-api", "uk-company-data", "company-data", "kyb", "due-diligence", "agents", "tools", "uk", "companystack", "cointel"]
 classifiers = [
   "Development Status :: 4 - Beta",
   "Intended Audience :: Developers",
